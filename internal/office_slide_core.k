@@ -1,4 +1,4 @@
-namespace core;
+namespace office_slide_core;
 
 fn master_placeholders(master_id: i64) -> i64 {
     if master_id == 1 { return 2; } // title + subtitle
