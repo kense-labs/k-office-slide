@@ -1,6 +1,6 @@
 # k-office-slide
 
-K1396 · 幻灯片母版 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1396 · 幻灯片母版 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 幻灯片母版布局套用器，按母版模板类型（标题页/双栏内容/纯图页）生成占位符槽位并继承背景色与页码开关。
 
@@ -11,7 +11,7 @@ K1396 · 幻灯片母版 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import office_slide;`：
 
 ```sh
-k add kense-labs/k-office-slide --version "^0.1.0"
+k add kense-labs/k-office-slide --version "^0.1.1"
 k lock
 k audit
 ```
