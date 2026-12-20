@@ -1,0 +1,8 @@
+{
+  "scope": "幻灯片母版布局套用器，按母版模板类型（标题页/双栏内容/纯图页）生成占位符槽位并继承背景色与页码开关。",
+  "domain": "母版编号、覆写背景色与页码显示开关共 48 组母版套用验证。",
+  "mutant": [
+    "    let bg = if override_bg > 0 { override_bg } else { master_bg };",
+    "    let bg = master_bg;"
+  ]
+}
