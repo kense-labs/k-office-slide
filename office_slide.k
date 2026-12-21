@@ -11,14 +11,14 @@ struct SlideApplied {
     show_footer:  bool = false,
 }
 
-fn slide_diagnostic(rc: i64) -> const u8[:] {
+inline fn slide_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "unknown_slide_master"; }
     if rc == 2 { return "invalid_background_luma"; }
     return "unknown_error";
 }
 
-fn apply_master(master_id: i64, override_bg: i64, hide_footer: bool) -> SlideApplied {
+inline fn apply_master(master_id: i64, override_bg: i64, hide_footer: bool) -> SlideApplied {
     let ph = office_slide_core::master_placeholders(master_id);
     if ph == 0 {
         return SlideApplied { ok: false, rc: 1, .. };
